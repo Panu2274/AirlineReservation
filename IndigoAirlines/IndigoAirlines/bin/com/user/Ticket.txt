@@ -1,0 +1,4 @@
+Ticket Status
+
+Booking ID | Booking-Time                   | From       | To         | No of Seats     | Amount    
+1376       | 2024-10-09 22:19               | Hyderabad  | Chennai    | 8               | 28000.00  

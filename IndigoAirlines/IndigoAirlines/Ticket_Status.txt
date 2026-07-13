@@ -1,0 +1,4 @@
+Ticket Status
+
+Booking ID | Booking-Time                   | From       | To         | No of Seats     | Amount    
+5980       | 2024-09-27 18:38               | Nashik     | Pune       | 2               | 6000.00   
